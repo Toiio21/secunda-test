@@ -1,0 +1,52 @@
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.dist/
+.build/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.cache/
+.venv/
+venv/
+ENV/
+
+# Env files / secrets
+.env
+.env.*
+!.env.example
+.env.local
+
+# Databases / data
+organizations.db
+/app/data/
+/data/
+
+# Alembic artifacts
+alembic/versions/__pycache__/
+
+# Logs
+*.log
+logs/
+
+# Docker
+*.pid
+
+# Node (if any frontend tooling appears)
+node_modules/
+
+# MacOS metadata
+Icon?
